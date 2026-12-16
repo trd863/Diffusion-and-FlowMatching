@@ -1,0 +1,9 @@
+__pycache__/
+*.pt
+*.npz
+*.aux
+*.log
+*.out
+logs/
+results/moons/
+results/checker/
